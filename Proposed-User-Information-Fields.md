@@ -1,4 +1,4 @@
-# Proposed User Information Fields
+Proposed user fields for the app so that we can create the proper data fields.
 
 ## User Bio Information
 
